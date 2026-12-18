@@ -249,11 +249,6 @@ export default function App() {
                     <br />
                     Teaching adults and kids all throughout Long Island seeking high-quality martial arts training, 
                     discipline, and self confidence.
-                    
-                    <br />
-                    Martial arts for kids with ADHD 
-                    <br />
-                    Suffolk County karate classes for shy kids Long Island. 
                     <br />
                     Ronkonkoma, NY
                     <br />
